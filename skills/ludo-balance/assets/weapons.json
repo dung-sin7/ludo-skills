@@ -1,0 +1,9 @@
+{ "note": "Illustrative numbers. Cost is in gold; dps = damage per hit x hits per second. To try a second model: add \"hit\": \"?\" to weights.benefit and \"hit\" to every item.",
+  "weights": { "benefit": { "dps": "?" } },
+  "items": [
+    {"name":"Sword","cost":100,"benefit":{"dps":20}},
+    {"name":"Hammer","cost":150,"benefit":{"dps":21}},
+    {"name":"Dagger","cost":120,"benefit":{"dps":24}},
+    {"name":"Spear","cost":110,"benefit":{"dps":19.6}},
+    {"name":"Bow","cost":130,"benefit":{"dps":18}}
+  ] }

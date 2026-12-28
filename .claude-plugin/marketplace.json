@@ -1,0 +1,12 @@
+{
+  "name": "ludo-skills",
+  "description": "Game design skills for Claude Code",
+  "owner": { "name": "dung-sin7" },
+  "plugins": [
+    {
+      "name": "ludo",
+      "source": "./",
+      "description": "13 game design skills: concept, balance, combat, levels, puzzles, game feel, narrative, playtesting, gameplay code, critique, serious games, play culture, and a guide to the Ludo Lab library."
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+{ "units": ["Knight","Archer","Flyer"], "prices": [50,75,100],
+  "losses": [[1,0.2,1],[1,1,0.4],[0,1,1]],
+  "targets": {"Knight":0.45,"Archer":0.35,"Flyer":0.2} }

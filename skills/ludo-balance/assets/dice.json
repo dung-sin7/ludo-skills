@@ -1,0 +1,1 @@
+{ "type":"dice", "seed":2026, "expressions":["2d6","1d11+1","1d6+4","5d2"], "condition":">=9" }

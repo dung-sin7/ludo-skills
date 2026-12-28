@@ -1,0 +1,1 @@
+{ "type":"progression", "levels":10, "required":{"kind":"linear","base":1000,"step":1000}, "reward":1000, "upgradePoints":{"kind":"linear","base":1,"step":1}, "maxJump":3 }

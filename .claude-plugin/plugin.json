@@ -1,0 +1,8 @@
+{
+  "name": "ludo",
+  "description": "13 game design skills: concept, balance, combat, levels, puzzles, game feel, narrative, playtesting, gameplay code, critique, serious games, play culture, and a guide to the Ludo Lab library.",
+  "version": "1.0.0",
+  "author": { "name": "dung-sin7" },
+  "repository": "https://github.com/dung-sin7/ludo-skills",
+  "keywords": ["game-design", "game-balance", "level-design", "playtest", "puzzle"]
+}

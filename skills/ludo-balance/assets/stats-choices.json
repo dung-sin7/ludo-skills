@@ -1,0 +1,1 @@
+{ "type":"choices", "totalGames":1000, "expectedWinRate":0.5, "expectedPickRate":0.5, "data":[{"name":"Sword","picks":720,"wins":418},{"name":"Axe","picks":610,"wins":299},{"name":"Bow","picks":150,"wins":95},{"name":"Staff","picks":520,"wins":188}] }

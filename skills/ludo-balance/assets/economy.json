@@ -1,0 +1,2 @@
+{ "type":"economy", "seed":2026, "days":180, "initialPlayers":200, "newPlayersPerDay":5, "dailyChurn":0.01, "startingGold":0,
+  "income":{"kind":"linear","base":100,"step":20}, "variation":0.3, "sinks":{"fixed":20,"incomeShare":0.2}, "itemPrice":500, "checkpoints":6 }

@@ -1,0 +1,1 @@
+{ "type":"loot", "seed":2026, "rate":0.02, "softPity":{"fromTry":50,"increasePerTry":0.02}, "hardPity":80, "players":100000, "thresholds":[50,60,79] }

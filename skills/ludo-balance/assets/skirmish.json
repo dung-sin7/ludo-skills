@@ -1,0 +1,5 @@
+{ "type":"skirmish", "seed":2026, "battles":20000, "firstMover":"random",
+  "teamA":[{"name":"Knight","health":30,"hitChance":0.55,"damage":"1d8+3","critChance":0.05}],
+  "teamB":[{"name":"Orc","health":30,"hitChance":0.55,"damage":"1d8+3","critChance":0.05}],
+  "variants":[ {"name":"A hit +5%","teamA":{"hitChance":0.60}}, {"name":"A dodge +5%","teamB":{"hitChance":0.50}},
+    {"name":"A health +10%","teamA":{"health":33}}, {"name":"A damage 1d14 (same mean)","teamA":{"damage":"1d14"}}, {"name":"Four Orcs, 8 health","teamB":{"count":4,"health":8}} ] }
